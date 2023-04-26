@@ -24,6 +24,7 @@
 1. What do do with said fish?
    * Do we sell 'em, collect 'em, or both?
       * I do not know yet
+         * Fish-E-Dex? (catch em all)
 
 
 
