@@ -15,7 +15,12 @@
       * Once E is pressed, the rod appears, but nothing happens, so the mechanic of a fish coming to the hook and catching it needs implemented
          * The mechanic will just to be to press a key (or random string of keys maybe?), and the fish will be caught 
          * _Potentially down the line add a % chance to catch the fish, and augment that based on how you upgrade your fishing rod_
-      * As for now, once the fish is caught a counter will go up to confirm it's working until an inventory system is created
+      * As for now, once the fish is caught a counter will go up to confirm it's working until an inventory system is created0
+
+1. Boating!
+   * Create the option to board the boat, and switch the camera view and player controller over to the boat until player gets out
+   * Player will be able to get out and walk around the edge of boat to fish
+
 
 **Later things to consider**
 
@@ -25,6 +30,11 @@
    * Do we sell 'em, collect 'em, or both?
       * I do not know yet
          * Fish-E-Dex? (catch em all)
+1. Housing, Upgrades, Traders
+   * Basically the bread and butter of a fishing game. A place to store your fish and display them.
+   * A place to upgrade your rod and boat (maybe even the house)
+   * Lastly, a place to trade your fish for money to afford above things
+
 
 
 
