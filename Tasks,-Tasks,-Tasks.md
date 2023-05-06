@@ -11,7 +11,7 @@
          *  For example, if you rotate completely 180, W should now know that “forward” is “backward” 
             * (REFERENCE IS OLD SCHOOL RUNESCAPE)
 
-1. Create the ability to "snag" a fish and use QTE to finally catch fish
+1. Create the ability to "snag" a fish and use QTE to finally catch fish 
       * Once E is pressed, the rod appears, but nothing happens, so the mechanic of a fish coming to the hook and catching it needs implemented
          * The mechanic will just to be to press a key (or random string of keys maybe?), and the fish will be caught 
          * _Potentially down the line add a % chance to catch the fish, and augment that based on how you upgrade your fishing rod_
