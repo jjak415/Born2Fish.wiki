@@ -1,8 +1,6 @@
 **> Born2Fish Task List <**
-🆕 = backlog
-🚧 = in progress
-✅ = complete
-❌ = cancelled
+
+🆕 = backlog | 🚧 = in progress | ✅ = complete | ❌ = cancelled
 
 
 **Main Tasks (Core)**
