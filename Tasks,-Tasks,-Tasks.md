@@ -17,6 +17,7 @@
          * The mechanic will just to be to press a key (or random string of keys maybe?), and the fish will be caught 
          * _Potentially down the line add a % chance to catch the fish, and augment that based on how you upgrade your fishing rod_
       * As for now, once the fish is caught a counter will go up to confirm it's working until an inventory system is created0
+         * add a state machine for fishing ! ! ! ! 
 
 1. Boating! 🆕
    * Create the option to board the boat, and switch the camera view and player controller over to the boat until player gets out
